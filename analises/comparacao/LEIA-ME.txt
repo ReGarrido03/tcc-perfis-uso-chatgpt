@@ -1,0 +1,59 @@
+COMPARAÇÃO DOS PERFIS DE USO DO CHATGPT — K-MEANS, GRADIENT BOOSTING (v2) E RANDOM FOREST
+==========================================================================================
+
+Nenhum algoritmo é executado de novo por estes scripts. Os perfis vêm dos arquivos que cada
+algoritmo já gerou. Os scripts só juntam esses perfis numa base única e fazem os gráficos e tabelas.
+
+
+COMO RODAR TUDO
+---------------
+1. Crie uma pasta "entradas" ao lado do rodar_tudo.py e coloque nela os 4 arquivos:
+     final_dataset.xlsx                          (base do questionário; 22.963 linhas)
+     dataset_com_perfis_gradient_boosting.csv    (saída do pipeline_gradient_boosting.py — versão v2)
+     perfil_de_cada_estudante.xlsx               (saída do rf_perfis.py)
+     kmeans_perfil_por_aluno.xlsx                (perfil K-means oficial de cada aluno)
+2. No terminal, dentro desta pasta:   python rodar_tudo.py
+3. Os resultados aparecem na pasta "resultados".
+
+Bibliotecas: pandas, numpy, scipy, matplotlib, seaborn e openpyxl (pip install pandas numpy scipy matplotlib seaborn openpyxl).
+
+
+O QUE CADA SCRIPT FAZ (na ordem do rodar_tudo.py)
+-------------------------------------------------
+montar_base_v2.py
+    Junta o perfil do Gradient Boosting v2 e do Random Forest a cada aluno do final_dataset.
+    - GB v2: o CSV está na mesma ordem das linhas do final_dataset com a Q18 completa (o script confere).
+    - RF: a 1ª coluna do perfil_de_cada_estudante.xlsx é o índice da linha no final_dataset.
+    Cria a coluna linha_final_dataset = número da linha no Excel (com o cabeçalho).
+
+adicionar_kmeans.py
+    Acrescenta o perfil K-means oficial, ligando pela linha do Excel (linha_excel).
+
+heatmaps_tcc.py                         -> resultados/1_mapas_de_calor_Q18
+    Mapa de calor da média de cada tarefa da Q18 por perfil (escala 1–5), um por algoritmo e um painel
+    com os três. Mesmo estilo da figura do K-means do TCC.
+
+socioeconomico.py                       -> resultados/2_perfis_x_socioeconomico
+    A_descritivo: retrato socioeconômico de cada perfil, um gráfico por variável (Q1 renda do país,
+    Q2, Q3, Q6, Q13, Q14, Q36, Q37, Q38, Q39, Q8, Q10), países e força da associação (V de Cramér).
+    B_regressao: regressão logística "super-usuário vs. perfil de menor uso" com todas as variáveis
+    juntas (erros robustos agrupados por país) e regressão linear da intensidade média da Q18.
+    Renda do país: classificação do Banco Mundial, ano fiscal 2027 (renda baixa juntada com média-baixa).
+
+classificacoes_3_metodos.py             -> resultados/3_paineis_classificacao
+    O mesmo painel do gerar_classificacoes.py original (A distribuição, B intensidade média,
+    C pizza, D radar), feito com o mesmo código para os 3 algoritmos.
+    Correções em relação ao original: nomes dos perfis do K-means iguais aos do TCC e nomes
+    corretos das tarefas no radar (Q18a = Escrita acadêmica ... Q18l = Programação).
+
+
+PASTA kmeans_original (só para documentar como o arquivo do K-means foi gerado)
+------------------------------------------------------------------------------
+gerar_pca_com_exportacao.py
+    É o gerar_pca.py da pasta classificacoes (2) com UM acréscimo: as linhas marcadas "ACRESCIMO"
+    gravam o kmeans_perfil_por_aluno.xlsx. Reproduz os perfis do TCC: 6.099 / 4.860 / 5.257 / 2.963.
+    Atenção: o script dá aos dois perfis intermediários os nomes trocados em relação ao TCC
+    ("Perfil tecnico/de estudo" = Textual, sem uso técnico; "Perfil de escrita/ideacao" = Estudo e uso técnico).
+gerar_kmeans_clusters_xlsx.py
+    Recria o kmeans_clusters.xlsx que o gerar_classificacoes.py original lê (só é preciso para rodar
+    o painel original do K-means).

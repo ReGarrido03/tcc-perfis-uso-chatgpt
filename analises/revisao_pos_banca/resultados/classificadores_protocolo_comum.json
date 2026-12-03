@@ -1,0 +1,456 @@
+{
+ "metricas": [
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "acuracia": 0.37122002085505734,
+   "acuracia_bal": 0.365193737455133,
+   "f1_macro": 0.35856581839173046,
+   "auc": 0.632126560620372,
+   "kappa": 0.14915376054860296,
+   "bac_cv": 0.36193239037070474,
+   "bac_cv_dp": 0.010982134924099739,
+   "majoritaria": 0.3167883211678832
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "acuracia": 0.3580813347236705,
+   "acuracia_bal": 0.35759987428563006,
+   "f1_macro": 0.34959172917570347,
+   "auc": 0.6317374238862002,
+   "kappa": 0.13783094090684778,
+   "bac_cv": 0.35627611256569025,
+   "bac_cv_dp": 0.01040202189799098,
+   "majoritaria": 0.3167883211678832
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "acuracia": 0.37518248175182484,
+   "acuracia_bal": 0.36192021205964126,
+   "f1_macro": 0.3564658833910366,
+   "auc": 0.6390583298024505,
+   "kappa": 0.15193549859125421,
+   "bac_cv": 0.3621092911902538,
+   "bac_cv_dp": 0.005446850549948283,
+   "majoritaria": 0.3172054223149114
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "acuracia": 0.3660062565172054,
+   "acuracia_bal": 0.3593073148213993,
+   "f1_macro": 0.3535658409544412,
+   "auc": 0.6317351910758496,
+   "kappa": 0.1451427584851186,
+   "bac_cv": 0.35989801951351413,
+   "bac_cv_dp": 0.005301143274456925,
+   "majoritaria": 0.3172054223149114
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "acuracia": 0.3553701772679875,
+   "acuracia_bal": 0.34799120297143576,
+   "f1_macro": 0.33637246861416426,
+   "auc": 0.6090102668404564,
+   "kappa": 0.1265990567182952,
+   "bac_cv": 0.34346287607282233,
+   "bac_cv_dp": 0.009736304309679793,
+   "majoritaria": 0.3495307612095933
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "acuracia": 0.3424400417101147,
+   "acuracia_bal": 0.342751904563891,
+   "f1_macro": 0.33199810204866703,
+   "auc": 0.6061779775497278,
+   "kappa": 0.11757356814844033,
+   "bac_cv": 0.34062894824657847,
+   "bac_cv_dp": 0.005896856893765458,
+   "majoritaria": 0.3495307612095933
+  }
+ ],
+ "importancia": [
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q1",
+   "queda": 0.05505375705942932,
+   "dp": 0.0040579721029780635
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q2",
+   "queda": 0.020160178948181118,
+   "dp": 0.005239257287895418
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q3",
+   "queda": 0.011745628089075255,
+   "dp": 0.003603880753409063
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q6",
+   "queda": 0.0050146912547163695,
+   "dp": 0.001338541834375307
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q36",
+   "queda": 0.0023363274408298162,
+   "dp": 0.0016887530334778935
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q37",
+   "queda": 0.003317113780822711,
+   "dp": 0.0010500860923367652
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q38",
+   "queda": 0.0051557476232506946,
+   "dp": 0.0019592420240449417
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q39",
+   "queda": 0.007620205334968905,
+   "dp": 0.0024937669512996277
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "GB",
+   "questao": "Q13",
+   "queda": 0.04100644305856914,
+   "dp": 0.0048804262809089335
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q1",
+   "queda": 0.04191330831974719,
+   "dp": 0.0052025801697079
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q2",
+   "queda": 0.019339677537329618,
+   "dp": 0.005065200979158734
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q3",
+   "queda": 0.00964688167610867,
+   "dp": 0.0030390308913460836
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q6",
+   "queda": 0.001835343118102617,
+   "dp": 0.0022271242440216076
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q36",
+   "queda": -0.0009578926102836782,
+   "dp": 0.002582582111454637
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q37",
+   "queda": 0.004458718665019096,
+   "dp": 0.002510473263820394
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q38",
+   "queda": 0.004769395094218925,
+   "dp": 0.0031911963928285413
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q39",
+   "queda": 0.006993195748784015,
+   "dp": 0.002503163750896976
+  },
+  {
+   "alvo": "Perfil_KMeans",
+   "classificador": "RF",
+   "questao": "Q13",
+   "queda": 0.028357176312193137,
+   "dp": 0.006420297186008009
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q1",
+   "queda": 0.05508201118094776,
+   "dp": 0.004158750050165916
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q2",
+   "queda": 0.01021103592553177,
+   "dp": 0.0030725513997643186
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q3",
+   "queda": 0.0030785991371158005,
+   "dp": 0.0011846311810519176
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q6",
+   "queda": 0.01163996422857011,
+   "dp": 0.0013550689707272582
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q36",
+   "queda": -0.00019813015115810462,
+   "dp": 0.00143068288722387
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q37",
+   "queda": -0.00043165714967022815,
+   "dp": 0.002211552232930769
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q38",
+   "queda": -0.00011386149192549878,
+   "dp": 0.0014258120314665345
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q39",
+   "queda": 0.0008409004097558904,
+   "dp": 0.002520713657492777
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "GB",
+   "questao": "Q13",
+   "queda": 0.039864039885699795,
+   "dp": 0.006269629053578065
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q1",
+   "queda": 0.04411935644743529,
+   "dp": 0.004744641706598839
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q2",
+   "queda": 0.010640114600219769,
+   "dp": 0.0034192932717661407
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q3",
+   "queda": 0.005211826989911994,
+   "dp": 0.0029492013048792406
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q6",
+   "queda": 0.002458251649820603,
+   "dp": 0.0023658468185479933
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q36",
+   "queda": 0.00013141183003756996,
+   "dp": 0.0023323204119628112
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q37",
+   "queda": -0.0010367861915482114,
+   "dp": 0.0014716799920785784
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q38",
+   "queda": 0.0012022053661879194,
+   "dp": 0.003472707843285104
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q39",
+   "queda": 0.0035938172962302175,
+   "dp": 0.0014627500939217303
+  },
+  {
+   "alvo": "Perfil_GB",
+   "classificador": "RF",
+   "questao": "Q13",
+   "queda": 0.03478709355615419,
+   "dp": 0.0076962358981561094
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q1",
+   "queda": 0.051150434249328455,
+   "dp": 0.006704457146483886
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q2",
+   "queda": 0.0001905372066776101,
+   "dp": 0.0027524981923823717
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q3",
+   "queda": 0.0035744799296246023,
+   "dp": 0.0027493874747209603
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q6",
+   "queda": 0.005607876631195496,
+   "dp": 0.0009354817104849168
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q36",
+   "queda": -0.0003615516629834503,
+   "dp": 0.00328886711746321
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q37",
+   "queda": 0.0005986300986047133,
+   "dp": 0.0021180380304171736
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q38",
+   "queda": 0.002313201093758227,
+   "dp": 0.0015863517242694259
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q39",
+   "queda": 0.00046956056793870935,
+   "dp": 0.0033668641818918534
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "GB",
+   "questao": "Q13",
+   "queda": 0.030491432116486056,
+   "dp": 0.005423861387768582
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q1",
+   "queda": 0.04655958401947094,
+   "dp": 0.002694168841461465
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q2",
+   "queda": 0.003423204292343762,
+   "dp": 0.002106253799822301
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q3",
+   "queda": 0.009076360572335785,
+   "dp": 0.0034708051966096058
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q6",
+   "queda": 0.0008990664388232594,
+   "dp": 0.001471804445904526
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q36",
+   "queda": -0.0016676750774687222,
+   "dp": 0.0022629827211512765
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q37",
+   "queda": -0.0016782840007682153,
+   "dp": 0.003271594349047286
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q38",
+   "queda": 0.0029037282912839357,
+   "dp": 0.0022348722843953442
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q39",
+   "queda": -0.003087303823304194,
+   "dp": 0.002804592900847938
+  },
+  {
+   "alvo": "Perfil_RF",
+   "classificador": "RF",
+   "questao": "Q13",
+   "queda": 0.03307239442761241,
+   "dp": 0.005183475005685902
+  }
+ ]
+}

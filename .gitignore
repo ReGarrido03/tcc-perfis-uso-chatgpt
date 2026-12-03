@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Sistema e Office
+.DS_Store
+Thumbs.db
+~$*
+
+# Cópias locais da base e entradas da comparação (geradas ao reproduzir)
+analises/final_dataset.xlsx
+analises/**/final_dataset.xlsx
+analises/comparacao/entradas/
+
+# Arquivos refeitos pelos scripts 03 e 04 da revisão pós-banca
+analises/revisao_pos_banca/resultados/rotulos/
+analises/revisao_pos_banca/resultados/base_sem_colombia.csv
