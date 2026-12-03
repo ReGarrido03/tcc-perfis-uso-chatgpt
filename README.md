@@ -27,7 +27,6 @@ analises/
   revisao_pos_banca/    análises pedidas pela banca para a versão 18: validação na Iris do artigo, base simulada sem grupos, estabilidade, teste sem a amostra colombiana, classificadores com protocolo comum e figuras novas
   graficos_tcc2/        gráficos complementares
   intermediarias/       análises de agosto a outubro de 2026, anteriores à versão final (produtividade, Q18, perguntas extras, K-means consolidado, super-usuário e outras)
-apresentacao/           slides da defesa (PPTX e PDF) e roteiro de fala, com a fala de cada apresentador
 ```
 
 ## Histórico do projeto
